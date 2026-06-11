@@ -5,15 +5,16 @@ public final class Figure {
     public Figure(String name, Point position) {
         this.name = name;
 
-        //создаём новый объект - копию
-        this.position = new Point(position.getX(), position.getY());
+        this.position = position.clone();
     }
 
-    public String getName() {return  name; }
+    public String getName() {
+        return name;
+    }
 
     public Point getPosition() {
         // возвращаем копию
-        return new Point(position.getX(), position.getY());
+        return position.clone();
     }
 
     @Override

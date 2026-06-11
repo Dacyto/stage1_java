@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args){
-        Point point = new Point(10,10);
+        Point point = new Point(7,7);
 
         Figure figure = new Figure("Square", point);
         System.out.println("До изменений: " + figure);
@@ -16,7 +16,5 @@ public class Main {
         p.setX(222);
         System.out.println("После изменения копии из геттера: " + figure);
 
-        //System.out.println(p);
-        //System.out.println(figure);
     }
 }
